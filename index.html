@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Yurt Kitchen | Fresh Food Delivered</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">🥘 Yurt Kitchen</div>
+    <ul class="nav-links">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#order" class="btn-nav">Order Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Fresh & Authentic Food,<br/>Delivered to Your Door</h1>
+      <p>Homemade recipes crafted with love. Order online in minutes.</p>
+      <a href="#menu" class="btn-primary">Browse Menu</a>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="menu-section">
+    <h2>Our Menu</h2>
+    <p class="section-sub">Pick your favorites and customize your order</p>
+    <div class="menu-grid" id="menuGrid"></div>
+  </section>
+
+  <!-- ORDER SUMMARY -->
+  <section id="order" class="order-section">
+    <h2>Your Order</h2>
+    <div class="order-box">
+      <div id="orderList"><p class="empty-msg">No items added yet.</p></div>
+      <div class="order-footer">
+        <span class="total-label">Total: <strong id="totalPrice">$0.00</strong></span>
+        <button class="btn-primary" onclick="placeOrder()">Place Order</button>
+        <button class="btn-secondary" onclick="clearOrder()">Clear</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about-section">
+    <h2>About Yurt Kitchen</h2>
+    <p>Yurt Kitchen was born out of a passion for sharing authentic Central Asian and fusion cuisine with the Bellevue community. Every dish is prepared fresh daily using quality ingredients sourced locally. We believe great food brings people together.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Us</h2>
+    <div class="contact-grid">
+      <div class="contact-item">📍 Bellevue, WA</div>
+      <div class="contact-item">📞 (425) 555-0199</div>
+      <div class="contact-item">✉️ hello@yurtkitchen.com</div>
+      <div class="contact-item">🕐 Mon–Sat: 10am – 9pm</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Yurt Kitchen. Built with ❤️ by Aibek Saidov.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
